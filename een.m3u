@@ -204,26 +204,15 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1639
 
 # USA
 #EXTINF:-1 tvg-id="WABC-DT.us" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/abc-us.png",ABC
-#EXTVLCOPT:http-referrer=https://tvnow.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cache0.wonvt.st/live/178232v17z1k5v1nckt35/master.m3u8
-
+https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=51&redirect_stream=true&max_res=true
 #EXTINF:-1 tvg-id="WCBS-TV.us" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cbs-logo-white-us.png",CBS
-#EXTVLCOPT:http-referrer=https://tvnow.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cache0.wonvt.st/live/0x8kufu0m609fs0hv3gqj/master.m3u8
-
+https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=52&redirect_stream=true&max_res=true
 #EXTINF:-1 tvg-id="WNBC-DT.us" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbc-us.png",NBC
-#EXTVLCOPT:http-referrer=https://tvnow.st/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Safari/537.36
-https://cache0.wonvt.st/live/108kde90atgxpe1b70g4o/master.m3u8
-
+https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=53&redirect_stream=true&max_res=true
 #EXTINF:-1 tvg-id="WNYW-DT.us" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-us.png",FOX
-https://tvsen6.aynaott.com/fox5/index.m3u8
-
+https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=54&redirect_stream=true&max_res=true
 #EXTINF:-1 tvg-id="WCCB-DT.us" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cw-us.png",CW
-http://23.237.104.106:8080/USA_WGN/index.m3u8
-
+https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=300&redirect_stream=true&max_res=true
 #EXTINF:-1 tvg-id="PBS.National.us2" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/pbs-us.png",PBS National
 https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=210&redirect_stream=true&max_res=true
 
