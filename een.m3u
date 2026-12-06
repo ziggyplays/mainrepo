@@ -561,6 +561,9 @@ https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thed
 #EXTINF:-1 tvg-id="Fox.Sports.2.us" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-sports-2-us.png",FOX Sports 2
 https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=758&redirect_stream=true&max_res=true
 
+#EXTINF:-1 tvg-id="MSG.Network.us" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/59/MSG_Network_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Desporto",MSG Network
+https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=765&redirect_stream=true&max_res=true
+
 #EXTINF:-1 tvg-id="TNT.HD.us" tvg-logo="http://schedulesdirect-api20141201-logos.s3.dualstack.us-east-1.amazonaws.com/stationLogos/s11164_dark_360w_270h.png" group-title="Desporto",TNT
 https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=338&redirect_stream=true&max_res=true
 
