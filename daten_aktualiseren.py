@@ -1,242 +1,279 @@
 
 import re
-import unicodedata
-from difflib import SequenceMatcher
-from urllib.parse import quote
+import urllib.request
+from urllib.parse import urljoin
 
-import requests
-
-BASE_URL = "https://raw.githubusercontent.com/ziggyplays/mainrepo/refs/heads/main/een.m3u"
-SOURCE_URL = "https://raw.githubusercontent.com/leanhhu061206/LIVETV/refs/heads/main/world.m3u"
-
+QUELL_DATEI = "een.m3u"
+ZIEL_DATEI = "zwee.m3u"
+REFERENZ_URL = "https://raw.githubusercontent.com/leanhhu061206/LIVETV/refs/heads/main/world.m3u"
 PROXY = "https://letzmy.dpdns.org/manifest.m3u8?url="
-OUTPUT = "zwee.m3u"
-
-HEADERS = {"User-Agent": "Mozilla/5.0"}
-TIMEOUT = 15
+PROXY_ALT = "https://letzmy.dpdns.org/manifest.m3u8?url="
+ZEIT_LIMIT = 15
 
 
-def fetch(url):
-    r = requests.get(url, headers=HEADERS, timeout=45)
-    r.raise_for_status()
-    return r.text
-
-
-def parse(text):
-    entries = []
-    header = []
-    current = None
-
-    for raw in text.replace("\r", "").split("\n"):
-        line = raw.strip()
-
-        if not line:
-            continue
-
-        if line.startswith("#EXTM3U"):
-            if not entries:
-                header = [raw]
-            continue
-
-        if line.startswith("#EXTINF:"):
-            current = {
-                "meta": [raw],
-                "url": "",
-                "name": "",
-                "id": ""
-            }
-            comma = line.rfind(",")
-            if comma >= 0:
-                current["name"] = line[comma + 1:].strip()
-
-            m = re.search(r'tvg-id="([^"]*)"', line, re.I)
-            if m:
-                current["id"] = m.group(1).strip()
-
-        elif line.startswith("#"):
-            if current:
-                current["meta"].append(raw)
-            else:
-                header.append(raw)
-
-        elif current:
-            current["url"] = line
-            entries.append(current)
-            current = None
-
-    return header, entries
-
-
-def normalize(name):
-    name = unicodedata.normalize("NFKD", name)
-    name = name.encode("ascii", "ignore").decode().lower()
-    name = re.sub(
-        r"\b(4k|uhd|fhd|full hd|hd|sd|1080p|720p|2160p)\b",
-        " ", name
+def url_lueden(url):
+    anfro = urllib.request.Request(
+        url,
+        headers={"User-Agent": "Mozilla/5.0"}
     )
-    return " ".join(re.sub(r"[^a-z0-9]", " ", name).split())
+    with urllib.request.urlopen(anfro, timeout=ZEIT_LIMIT) as antwort:
+        return antwort.read().decode("utf-8", errors="replace")
 
 
-def quality(entry):
-    text = (entry["name"] + " " + entry["url"]).lower()
-
-    if re.search(r"\b(4k|uhd|2160p)\b", text):
-        return 2160
-    if re.search(r"\b(fhd|1080p|1080)\b", text):
-        return 1080
-    if re.search(r"\b(hd|720p|720)\b", text):
-        return 720
-    return 0
+def datei_lueden(datei):
+    with open(datei, "r", encoding="utf-8-sig") as f:
+        return f.read()
 
 
-def hls_quality(url):
-    try:
-        with requests.get(
-            url, headers=HEADERS,
-            timeout=TIMEOUT, stream=True
-        ) as r:
-            if r.status_code != 200:
-                return 0, 0
+def datei_schreiwen(datei, inhalt):
+    with open(datei, "w", encoding="utf-8", newline="\n") as f:
+        f.write(inhalt)
 
-            best = (0, 0)
-            total = 0
 
-            for line in r.iter_lines(decode_unicode=True):
-                if not line:
-                    continue
+def attribut_liesen(zeil, attribut):
+    muster = r'(?:^|\s)' + re.escape(attribut) + r'="([^"]*)"'
+    treffer = re.search(muster, zeil, re.IGNORECASE)
+    return treffer.group(1).strip() if treffer else ""
 
-                total += len(line)
-                if total > 200000:
+
+def playlist_analyséieren(inhalt):
+    zeilen = inhalt.splitlines()
+    resultater = []
+
+    i = 0
+    while i < len(zeilen):
+        if zeilen[i].startswith("#EXTINF:"):
+            extinf = zeilen[i]
+            url_index = None
+
+            for j in range(i + 1, len(zeilen)):
+                if zeilen[j].strip() and not zeilen[j].startswith("#"):
+                    url_index = j
                     break
 
-                if line.startswith("#EXT-X-STREAM-INF"):
-                    res = re.search(r"RESOLUTION=\d+x(\d+)", line)
-                    bw = re.search(r"BANDWIDTH=(\d+)", line)
+            if url_index is not None:
+                titel = extinf.split(",", 1)[-1].strip()
 
-                    candidate = (
-                        int(res.group(1)) if res else 0,
-                        int(bw.group(1)) if bw else 0
-                    )
-                    best = max(best, candidate)
+                resultater.append({
+                    "extinf": extinf,
+                    "titel": titel,
+                    "tvg_id": attribut_liesen(extinf, "tvg-id"),
+                    "land": attribut_liesen(extinf, "country"),
+                    "group": attribut_liesen(extinf, "group-title"),
+                    "url": zeilen[url_index].strip(),
+                    "url_index": url_index
+                })
 
-            return best
+        i += 1
 
-    except requests.RequestException:
-        return 0, 0
+    return resultater
 
 
-def find_best(base, sources):
-    base_id = base["id"].casefold()
-    base_name = normalize(base["name"])
+def land_normalisieren(land):
+    return re.sub(r"\s+", " ", land.strip()).casefold()
 
-    candidates = []
 
-    for item in sources:
-        source_id = item["id"].casefold()
-        source_name = normalize(item["name"])
+def numm_normaliséieren(numm):
+    # Klammeren an hiren Inhalt ginn ignoréiert.
+    numm = re.sub(r"\([^)]*\)", " ", numm)
 
-        if base_id and source_id and base_id == source_id:
-            similarity = 1.0
-        elif base_name and source_name:
-            similarity = SequenceMatcher(
-                None, base_name, source_name
-            ).ratio()
-        else:
-            continue
+    # Qualitaets- an Backup-Bezeechnunge ginn ignoréiert.
+    numm = re.sub(
+        r"\b(4k|uhd|fhd|hd|sd|1080p|720p|576p|backup)\b",
+        " ",
+        numm,
+        flags=re.IGNORECASE
+    )
 
-        if similarity >= 0.90:
-            candidates.append((similarity, item))
+    # Zuelen ausserhalb vu Klammeren bleiwen erhalen.
+    numm = re.sub(r"[^a-zA-Z0-9]+", " ", numm)
+    return re.sub(r"\s+", " ", numm).strip().casefold()
 
-    if not candidates:
+
+def qualitaet_bezeechnung(numm):
+    n = numm.upper()
+
+    if "4K" in n or "UHD" in n:
+        return 4
+    if "FHD" in n or "1080" in n:
+        return 3
+    if "HD" in n or "720" in n:
+        return 2
+    return 1
+
+
+def hls_varianten_lueden(url):
+    try:
+        inhalt = url_lueden(url)
+    except Exception:
         return None
 
-    candidates.sort(key=lambda x: x[0], reverse=True)
-    best_similarity = candidates[0][0]
+    if "#EXT-X-STREAM-INF" not in inhalt:
+        return None
 
-    candidates = [
-        item for score, item in candidates
-        if score >= max(0.94, best_similarity - 0.02)
+    zeilen = inhalt.splitlines()
+    varianten = []
+    aktuell = 0
+
+    for i, zeil in enumerate(zeilen):
+        if zeil.startswith("#EXT-X-STREAM-INF:"):
+            res = re.search(r"RESOLUTION=\d+x(\d+)", zeil)
+            band = re.search(r"BANDWIDTH=(\d+)", zeil)
+
+            haicht = int(res.group(1)) if res else 0
+            bandwidth = int(band.group(1)) if band else 0
+
+            if haicht >= 2160:
+                aktuell = 4
+            elif haicht >= 1080:
+                aktuell = 3
+            elif haicht >= 720:
+                aktuell = 2
+            else:
+                aktuell = 1
+
+            for j in range(i + 1, len(zeilen)):
+                if zeilen[j].strip() and not zeilen[j].startswith("#"):
+                    varianten.append({
+                        "url": urljoin(url, zeilen[j].strip()),
+                        "qualitaet": aktuell,
+                        "bandwidth": bandwidth
+                    })
+                    break
+
+    if not varianten:
+        return None
+
+    varianten.sort(
+        key=lambda x: (x["qualitaet"], x["bandwidth"]),
+        reverse=True
+    )
+
+    return varianten[0]
+
+
+def beschte_stream_quell(url):
+    variant = hls_varianten_lueden(url)
+
+    if variant:
+        return variant["url"], variant["qualitaet"]
+
+    return url, 1
+
+
+def proxy_url(url):
+    # D'URL gëtt bewosst net codéiert.
+    # De Proxy-Prefix steet genee eemol virun der URL.
+    if url.startswith(PROXY):
+        url = url[len(PROXY):]
+
+    return PROXY + url
+
+
+def kandidat_fannen(quell, referenz):
+    land = quell["land"]
+    tvg_id = quell["tvg_id"]
+    numm = numm_normaliséieren(quell["titel"])
+
+    if not land:
+        return None
+
+    # Nëmmen de selwechte Land duerf benotzt ginn.
+    land_kandidaten = [
+        r for r in referenz
+        if r["group"] and
+        land_normaliséieren(r["group"]) == land_normaliséieren(land)
     ]
 
-    scored = []
+    if not land_kandidaten:
+        return None
 
-    for item in candidates[:8]:
-        height, bandwidth = hls_quality(item["url"])
+    # Als éischt gëtt d'tvg-id benotzt.
+    if tvg_id:
+        id_kandidaten = [
+            r for r in land_kandidaten
+            if r["tvg_id"] and
+            r["tvg_id"].casefold() == tvg_id.casefold()
+        ]
+    else:
+        id_kandidaten = []
 
-        # La résolution HLS réelle prime sur le nom du flux.
-        resolution = height if height else quality(item)
+    if id_kandidaten:
+        kandidaten = id_kandidaten
+    else:
+        # Wann et keng passend tvg-id gëtt, gëtt den Numm verglach.
+        kandidaten = [
+            r for r in land_kandidaten
+            if numm_normaliséieren(r["titel"]) == numm
+        ]
 
-        scored.append((
-            resolution,
-            bandwidth,
-            quality(item),
-            item
-        ))
+    if not kandidaten:
+        return None
 
-    scored.sort(key=lambda x: x[:3], reverse=True)
+    beschte = None
+    beschte_score = (-1, -1)
 
-    return scored[0][3] if scored else None
+    for kandidat in kandidaten:
+        stream_url, hls_qualitaet = beschte_stream_quell(
+            kandidat["url"]
+        )
+
+        titel_qualitaet = qualitaet_bezeechnung(
+            kandidat["titel"]
+        )
+
+        qualitaet = max(hls_qualitaet, titel_qualitaet)
+        score = (qualitaet, titel_qualitaet)
+
+        if score > beschte_score:
+            beschte_score = score
+            beschte = stream_url
+
+    return beschte
 
 
-def main():
-    print("Lecture des playlists...")
+def playlist_aktualiseren():
+    print("Playlist gëtt gelueden...")
 
-    base_text = fetch(BASE_URL)
-    source_text = fetch(SOURCE_URL)
+    quell_inhalt = datei_lueden(QUELL_DATEI)
+    referenz_inhalt = url_lueden(REFERENZ_URL)
 
-    header, base_entries = parse(base_text)
-    _, source_entries = parse(source_text)
+    quell = playlist_analyséieren(quell_inhalt)
+    referenz = playlist_analyséieren(referenz_inhalt)
 
-    result = ["#EXTM3U"]
-    if header:
-        result = [header[0]]
+    zeilen = quell_inhalt.splitlines()
+    aktualiséiert = 0
+    behalen = 0
 
-    updated = 0
-    ignored = 0
+    for kanal in quell:
+        url = kanal["url"]
 
-    for entry in base_entries:
-        old_url = entry["url"]
-
-        # Ne toucher qu'aux liens utilisant exactement le proxy.
-        if not old_url.startswith(PROXY):
-            result.extend(entry["meta"])
-            result.append(old_url)
-            ignored += 1
+        # Nëmmen URLen mam richtege Proxy-Prefix ginn aktualiséiert.
+        if not url.startswith(PROXY):
+            behalen += 1
             continue
 
-        best = find_best(entry, source_entries)
+        nei_url = kandidat_fannen(kanal, referenz)
 
-        result.extend(entry["meta"])
+        if nei_url:
+            zeilen[kanal["url_index"]] = proxy_url(nei_url)
+            aktualiséiert += 1
+            print("Aktualiséiert: " + kanal["titel"])
+        else:
+            behalen += 1
+            print("Kee Match fonnt: " + kanal["titel"])
 
-        if not best:
-            result.append(old_url)
-            print("Aucune correspondance :", entry["name"])
-            continue
-
-        new_url = best["url"]
-
-        # Évite un double préfixe si la source utilise déjà le proxy.
-        if new_url.startswith(PROXY):
-            new_url = new_url[len(PROXY):]
-
-        # Encode l'URL complète pour préserver ? et & dans le paramètre.
-        final_url = PROXY + quote(new_url, safe="")
-
-        result.append(final_url)
-
-        if final_url != old_url:
-            updated += 1
-            print("Actualisé :", entry["name"])
-
-    with open(OUTPUT, "w", encoding="utf-8") as f:
-        f.write("\n".join(result) + "\n")
+    datei_schreiwen(ZIEL_DATEI, "\n".join(zeilen) + "\n")
 
     print("--------------------------------")
-    print("Actualisation terminée")
-    print("Liens modifiés :", updated)
-    print("Liens ignorés :", ignored)
-    print("Fichier créé :", OUTPUT)
+    print("Aktualiséiert: " + str(aktualiséiert))
+    print("Al URL behalen: " + str(behalen))
+    print("Fäerdeg: zwee.m3u gouf gespäichert.")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        playlist_aktualiseren()
+    except Exception as fehler:
+        print("Feeler: " + str(fehler))
+        raise
