@@ -86,8 +86,8 @@ NUMBER_WORDS = {
 
 CYRILLIC_TO_LATIN = str.maketrans({
     "а": "a", "б": "b", "в": "v", "г": "g", "д": "d",
-    "е": "e", "е": "yo", "ж": "zh", "з": "z", "и": "i",
-    "и": "y", "к": "k", "л": "l", "м": "m", "н": "n",
+    "е": "e", "ё": "yo", "ж": "zh", "з": "z", "и": "i",
+    "й": "y", "к": "k", "л": "l", "м": "m", "н": "n",
     "о": "o", "п": "p", "р": "r", "с": "s", "т": "t",
     "у": "u", "ф": "f", "х": "kh", "ц": "ts", "ч": "ch",
     "ш": "sh", "щ": "shch", "ъ": "", "ы": "y", "ь": "",
@@ -136,11 +136,10 @@ def numm_normalisieren(numm, land=""):
     numm = "".join(c for c in numm if not unicodedata.combining(c))
     numm = numm.casefold()
 
-    # Russian names may be written in Cyrillic or transliterated Latin.
-    if land_normalisieren(land) == "russia":
-        numm = numm.translate(CYRILLIC_TO_LATIN)
+    # Transliterate Cyrillic even when the country field is missing.
+    numm = numm.translate(CYRILLIC_TO_LATIN)
 
-    # Keep letters and digits, including Cyrillic before Russian transliteration.
+    # Keep letters and digits after transliteration.
     numm = re.sub(r"[^a-z0-9]+", " ", numm)
     tokens = re.sub(r"\s+", " ", numm).strip().split()
     tokens = nombre_mots_vers_chiffres(tokens)
@@ -239,15 +238,16 @@ def kandidat_fannen(quell, referenz):
     tvg_id = quell["tvg_id"]
     numm = numm_normalisieren(quell["titel"], land)
 
-    if not land:
-        return None
-
-    # Nemmen de selwechte Land duerf benotzt ginn.
-    land_kandidaten = [
-        r for r in referenz
-        if r["group"] and
-        land_normalisieren(r["group"]) == land_normalisieren(land)
-    ]
+    # If the source country is known, restrict matching to that country.
+    # If it is missing, search every entry in the reference playlist.
+    if land:
+        land_kandidaten = [
+            r for r in referenz
+            if r["group"] and
+            land_normalisieren(r["group"]) == land_normalisieren(land)
+        ]
+    else:
+        land_kandidaten = referenz
 
     if not land_kandidaten:
         return None
