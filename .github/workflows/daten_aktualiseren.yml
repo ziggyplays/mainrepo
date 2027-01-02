@@ -26,7 +26,7 @@ jobs:
         run: pip install requests
 
       - name: Actualisation de la playlist
-        run: python update_playlist.py
+        run: python daten_aktualiseren.py
 
       - name: Enregistrement de ZWEE
         run: |
