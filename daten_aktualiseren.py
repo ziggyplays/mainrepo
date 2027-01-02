@@ -1,5 +1,6 @@
 
 import re
+import unicodedata
 import urllib.request
 from urllib.parse import urljoin
 
@@ -36,7 +37,7 @@ def attribut_liesen(zeil, attribut):
     return treffer.group(1).strip() if treffer else ""
 
 
-def playlist_analyséieren(inhalt):
+def playlist_analysieren(inhalt):
     zeilen = inhalt.splitlines()
     resultater = []
 
@@ -73,11 +74,56 @@ def land_normalisieren(land):
     return re.sub(r"\s+", " ", land.strip()).casefold()
 
 
-def numm_normaliséieren(numm):
-    # Klammeren an hiren Inhalt ginn ignoréiert.
-    numm = re.sub(r"\([^)]*\)", " ", numm)
+NUMBER_WORDS = {
+    "zero": 0, "one": 1, "two": 2, "three": 3, "four": 4,
+    "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9,
+    "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13,
+    "fourteen": 14, "fifteen": 15, "sixteen": 16,
+    "seventeen": 17, "eighteen": 18, "nineteen": 19,
+    "twenty": 20, "thirty": 30, "forty": 40, "fifty": 50,
+    "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90
+}
 
-    # Qualitaets- an Backup-Bezeechnunge ginn ignoréiert.
+CYRILLIC_TO_LATIN = str.maketrans({
+    "а": "a", "б": "b", "в": "v", "г": "g", "д": "d",
+    "е": "e", "е": "yo", "ж": "zh", "з": "z", "и": "i",
+    "и": "y", "к": "k", "л": "l", "м": "m", "н": "n",
+    "о": "o", "п": "p", "р": "r", "с": "s", "т": "t",
+    "у": "u", "ф": "f", "х": "kh", "ц": "ts", "ч": "ch",
+    "ш": "sh", "щ": "shch", "ъ": "", "ы": "y", "ь": "",
+    "э": "e", "ю": "yu", "я": "ya"
+})
+
+
+def nombre_mots_vers_chiffres(tokens):
+    resultat = []
+    i = 0
+
+    while i < len(tokens):
+        mot = tokens[i]
+        valeur = NUMBER_WORDS.get(mot)
+
+        if valeur is None:
+            resultat.append(mot)
+            i += 1
+            continue
+
+        # Combine forms such as "twenty one" into "21".
+        if valeur >= 20 and i + 1 < len(tokens):
+            unite = NUMBER_WORDS.get(tokens[i + 1])
+            if unite is not None and 1 <= unite <= 9:
+                valeur += unite
+                i += 1
+
+        resultat.append(str(valeur))
+        i += 1
+
+    return resultat
+
+
+def numm_normalisieren(numm, land=""):
+    # Text in parentheses, quality labels and backup labels are ignored.
+    numm = re.sub(r"\([^)]*\)", " ", numm)
     numm = re.sub(
         r"\b(4k|uhd|fhd|hd|sd|1080p|720p|576p|backup)\b",
         " ",
@@ -85,9 +131,27 @@ def numm_normaliséieren(numm):
         flags=re.IGNORECASE
     )
 
-    # Zuelen ausserhalb vu Klammeren bleiwen erhalen.
-    numm = re.sub(r"[^a-zA-Z0-9]+", " ", numm)
-    return re.sub(r"\s+", " ", numm).strip().casefold()
+    # Remove accents and normalize case for every country.
+    numm = unicodedata.normalize("NFKD", numm)
+    numm = "".join(c for c in numm if not unicodedata.combining(c))
+    numm = numm.casefold()
+
+    # Russian names may be written in Cyrillic or transliterated Latin.
+    if land_normalisieren(land) == "russia":
+        numm = numm.translate(CYRILLIC_TO_LATIN)
+
+    # Keep letters and digits, including Cyrillic before Russian transliteration.
+    numm = re.sub(r"[^a-z0-9]+", " ", numm)
+    tokens = re.sub(r"\s+", " ", numm).strip().split()
+    tokens = nombre_mots_vers_chiffres(tokens)
+    numm = " ".join(tokens)
+
+    # Known spelling variants.
+    compact = numm.replace(" ", "")
+    if compact == "cmtv":
+        return "cmtv"
+
+    return numm
 
 
 def qualitaet_bezeechnung(numm):
@@ -162,7 +226,7 @@ def beschte_stream_quell(url):
 
 
 def proxy_url(url):
-    # D'URL gëtt bewosst net codéiert.
+    # D'URL gett bewosst net codeiert.
     # De Proxy-Prefix steet genee eemol virun der URL.
     if url.startswith(PROXY):
         url = url[len(PROXY):]
@@ -173,12 +237,12 @@ def proxy_url(url):
 def kandidat_fannen(quell, referenz):
     land = quell["land"]
     tvg_id = quell["tvg_id"]
-    numm = numm_normaliséieren(quell["titel"])
+    numm = numm_normalisieren(quell["titel"], land)
 
     if not land:
         return None
 
-    # Nëmmen de selwechte Land duerf benotzt ginn.
+    # Nemmen de selwechte Land duerf benotzt ginn.
     land_kandidaten = [
         r for r in referenz
         if r["group"] and
@@ -188,7 +252,7 @@ def kandidat_fannen(quell, referenz):
     if not land_kandidaten:
         return None
 
-    # Als éischt gëtt d'tvg-id benotzt.
+    # Als eischt gett d'tvg-id benotzt.
     if tvg_id:
         id_kandidaten = [
             r for r in land_kandidaten
@@ -201,10 +265,10 @@ def kandidat_fannen(quell, referenz):
     if id_kandidaten:
         kandidaten = id_kandidaten
     else:
-        # Wann et keng passend tvg-id gëtt, gëtt den Numm verglach.
+        # Wann et keng passend tvg-id gett, gett den Numm verglach.
         kandidaten = [
             r for r in land_kandidaten
-            if numm_normaliséieren(r["titel"]) == numm
+            if numm_normalisieren(r["titel"], land) == numm
         ]
 
     if not kandidaten:
@@ -233,22 +297,22 @@ def kandidat_fannen(quell, referenz):
 
 
 def playlist_aktualiseren():
-    print("Playlist gëtt gelueden...")
+    print("Playlist gett gelueden...")
 
     quell_inhalt = datei_lueden(QUELL_DATEI)
     referenz_inhalt = url_lueden(REFERENZ_URL)
 
-    quell = playlist_analyséieren(quell_inhalt)
-    referenz = playlist_analyséieren(referenz_inhalt)
+    quell = playlist_analysieren(quell_inhalt)
+    referenz = playlist_analysieren(referenz_inhalt)
 
     zeilen = quell_inhalt.splitlines()
-    aktualiséiert = 0
+    aktualisiert = 0
     behalen = 0
 
     for kanal in quell:
         url = kanal["url"]
 
-        # Nëmmen URLen mam richtege Proxy-Prefix ginn aktualiséiert.
+        # Nemmen URLen mam richtege Proxy-Prefix ginn aktualisiert.
         if not url.startswith(PROXY):
             behalen += 1
             continue
@@ -257,8 +321,8 @@ def playlist_aktualiseren():
 
         if nei_url:
             zeilen[kanal["url_index"]] = proxy_url(nei_url)
-            aktualiséiert += 1
-            print("Aktualiséiert: " + kanal["titel"])
+            aktualisiert += 1
+            print("Aktualiseiert: " + kanal["titel"])
         else:
             behalen += 1
             print("Kee Match fonnt: " + kanal["titel"])
@@ -266,9 +330,9 @@ def playlist_aktualiseren():
     datei_schreiwen(ZIEL_DATEI, "\n".join(zeilen) + "\n")
 
     print("--------------------------------")
-    print("Aktualiséiert: " + str(aktualiséiert))
+    print("Aktualiseiert: " + str(aktualisiert))
     print("Al URL behalen: " + str(behalen))
-    print("Fäerdeg: zwee.m3u gouf gespäichert.")
+    print("Faerdeg: zwee.m3u gouf gespaichert.")
 
 
 if __name__ == "__main__":
