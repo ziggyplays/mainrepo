@@ -8,7 +8,6 @@ QUELL_DATEI = "een.m3u"
 ZIEL_DATEI = "zwee.m3u"
 REFERENZ_URL = "https://raw.githubusercontent.com/leanhhu061206/LIVETV/refs/heads/main/world.m3u"
 PROXY = "https://letzmy.dpdns.org/manifest.m3u8?url="
-PROXY_ALT = "https://letzmy.dpdns.org/manifest.m3u8?url="
 ZEIT_LIMIT = 15
 
 
