@@ -182,7 +182,7 @@ def kandidat_fannen(quell, referenz):
     land_kandidaten = [
         r for r in referenz
         if r["group"] and
-        land_normaliséieren(r["group"]) == land_normaliséieren(land)
+        land_normalisieren(r["group"]) == land_normalisieren(land)
     ]
 
     if not land_kandidaten:
