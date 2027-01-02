@@ -1,5 +1,5 @@
 
-name: Actualisation automatique ZWEE
+name: Automatesch Datenaktualiséierung
 
 on:
   schedule:
@@ -10,30 +10,25 @@ permissions:
   contents: write
 
 jobs:
-  update:
+  daten-aktualiseren:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Récupération du dépôt
+      - name: Repository eroflueden
         uses: actions/checkout@v4
 
-      - name: Installation Python
+      - name: Python astellen
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Installation des dépendances
-        run: pip install requests
-
-      - name: Actualisation de la playlist
+      - name: Daten aktualiseren
         run: python daten_aktualiseren.py
 
-      - name: Enregistrement de ZWEE
+      - name: Resultat späicheren
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add zwee.m3u
-          git diff --cached --quiet || (
-            git commit -m "Actualisation automatique ZWEE"
-            git push
-          )
+          git diff --cached --quiet || git commit -m "Daten automatesch aktualiséiert"
+          git push
