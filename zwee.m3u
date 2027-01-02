@@ -16,11 +16,11 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3101553820
 #EXTVLCOPT:http-referrer=https://www.rtp.pt/play/direto/rtp3
 https://streaming-live.rtp.pt/liverepeater/smil:rtpnHD.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="SIC.Noticias.pt" group-title="Generalista" country="Portugal" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/sic-noticias-pt.png" ,SIC Notícias
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/213263083005d8ef8a565c
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/213263083005d8ef8a565c
 #EXTINF:-1 tvg-id="CNN.Portugal.pt" group-title="Generalista" country="Portugal" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNNPortugal.pt.png",CNN Portugal
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2182682775
 #EXTINF:-1 tvg-id="CMTV.HD.pt" group-title="Generalista" country="Portugal" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2d/CM_TV_logo.png",CMTV
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/805844173b05e1a81e31d
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/805844173b05e1a81e31d
 #EXTINF:-1 tvg-id="Euronews.Portugues.pt" group-title="Generalista" country="Portugal" tvg-logo="https://www.zupimages.net/up/26/16/54go.png",Euronews PT
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="ARTV.pt" group-title="Generalista" country="Portugal" tvg-logo="https://www.zupimages.net/up/26/49/br76.png",ARTV
@@ -43,7 +43,7 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3813068770
 #EXTINF:-1 tvg-id="arte.France.fr" group-title="Generalista" tvg-logo="https://i.ibb.co/BPpZPBn/arte.png" country="France",Arte
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/621108426
 #EXTINF:-1 tvg-id="LCP-AN.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/lcp-fr.png" country="France",LCP-Public Sénat
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/218551255e835771bbd81
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/218551255e835771bbd81
 #EXTINF:-1 tvg-id="W9.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/w9-fr.png" country="France",W9
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/128046615
 #EXTINF:-1 tvg-id="TMC.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/tmc-fr.png" country="France",TMC
@@ -69,20 +69,20 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TF1SeriesFilms.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/tf1-series-films-fr.png" country="France",TF1 Séries Films
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1517845231
 #EXTINF:-1 tvg-id="L.EquipeTV.fr" group-title="Generalista" tvg-logo="https://i.ibb.co/KXhYwm0/lequipe.png" country="France",L'Équipe TV
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/38373319428576fb860cef
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/38373319428576fb860cef
 #EXTINF:-1 tvg-id="6ter.fr" group-title="Generalista" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/07/6ter.png" country="France",6ter
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/4239659507
 #EXTINF:-1 tvg-id="RMC.Story.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/rmc-story-fr.png" country="France",RMC Story
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1668303217
 #EXTINF:-1 tvg-id="RMC.Decouverte.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/rmc-decouverte-fr.png" country="France",RMC Découverte
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2957270266f8a57fc4d110
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2957270266f8a57fc4d110
 #EXTINF:-1 tvg-id="RMC.Life.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/rmc-life-fr.png" country="France",RMC Life
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/497192127
 
 #EXTINF:-1 tvg-id="Canal+.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/canal-plus-fr.png" country="France",Canal+
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2421698062
 #EXTINF:-1 tvg-name="ParisPremiere.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/paris-premiere-fr.png" country="France",Paris Première
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/21397590080b92bf1cb6f0
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/21397590080b92bf1cb6f0
 
 #EXTINF:-1 tvg-id="ComedyCentral.fr" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/comedy-central-us.png" country="France",Comedy Central FR
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
@@ -100,9 +100,9 @@ https://edge13.vedge.infomaniak.com/livecast/ik:puissancetelevision/manifest.m3u
 
 # Spain
 #EXTINF:-1 tvg-id="Canal.La1.TVE.es" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/tve-1-es.png" country="Spain",La 1
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2673626663280df7ccd0b9
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2673626663280df7ccd0b9
 #EXTINF:-1 tvg-id="Canal.La2.TVE.es" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/tve-2-es.png" country="Spain",La 2
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/779986648a39769595123
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/779986648a39769595123
 #EXTINF:-1 tvg-id="Antena3.es" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/antena-3-es.png" country="Spain",Antena 3
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2255480833
 #EXTINF:-1 tvg-id="Cuatro.es" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/cuatro-es.png" country="Spain",Cuatro
@@ -142,7 +142,7 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1399585566
 #EXTINF:-1 tvg-id="Channel5.uk" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/channel-5-uk.png" country="United Kingdom",Channel 5
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2680290176
 #EXTINF:-1 tvg-id="BBC3.uk" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-three-uk.png" country="United Kingdom",BBC Three
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5898674922cb86a04fcd0
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/5898674922cb86a04fcd0
 #EXTINF:-1 tvg-id="ITV2.uk" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/itv-2-uk.png" country="United Kingdom",ITV2
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/493678771
 #EXTINF:-1 tvg-id="BBC4.uk" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-four-uk.png" country="United Kingdom",BBC Four
@@ -173,7 +173,7 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2099765212
 #EXTINF:-1 tvg-id="3sat.de" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/3sat-de.png" country="Germany",3sat
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/991798146
 #EXTINF:-1 tvg-id="SuperRTL.de" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/rtl-super-de.png" ,Super RTL
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1077497828624b07013b07
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1077497828624b07013b07
 #EXTINF:-1 tvg-id="Sixx.de" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/sixx-de.png" country="Germany",Sixx
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3945112540
 #EXTINF:-1 tvg-id="Pro7Maxx.de" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/pro-sieben-maxx-de.png" country="Germany",ProSieben Maxx
@@ -218,25 +218,25 @@ https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thed
 
 # Russia
 #EXTINF:-1 tvg-id="ChannelOne.ru" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/russia/channel-one-ru.png",Perviy Kanal
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3816805706731251182a76
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3816805706731251182a76
 #EXTINF:-1 tvg-id="Russia1.ru" group-title="Generalista" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russia-1.svg/1280px-Russia-1.svg.png",Rossiya 1
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3752798550cb647b3c0e2e
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3752798550cb647b3c0e2e
 #EXTINF:-1 tvg-id="NTV.ru" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/russia/ntv-ru.png",NTV
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/983685089eea34094af26
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/983685089eea34094af26
 #EXTINF:-1 tvg-id="Channel5.ru" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/russia/channel-5-ru.png",5 Kanal
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/118303099373624d397e2a
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/118303099373624d397e2a
 #EXTINF:-1 tvg-id="Russia24.ru" group-title="Generalista" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Rossiya-24_Logo.svg/1280px-Rossiya-24_Logo.svg.png",Rossiya 24
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/762353583ddde07aed73f
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/762353583ddde07aed73f
 #EXTINF:-1 tvg-id="RussiaK.ru" group-title="Generalista" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Russia-Cultura.svg/1280px-Russia-Cultura.svg.png",Rossiya K
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/847607886bd9af14de58
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/847607886bd9af14de58
 #EXTINF:-1 tvg-id="RENTV.ru" group-title="Generalista" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/REN_TV_logo_2017.svg/960px-REN_TV_logo_2017.svg.png",REN TV
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/34179420655d6c9ac9ae28
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/34179420655d6c9ac9ae28
 #EXTINF:-1 tvg-id="STS.ru" group-title="Generalista" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/86/Logo_%D0%A1%D0%A2%D0%A1_23-10-2017.png",STS
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4248293620b71049d24f4c
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/4248293620b71049d24f4c
 #EXTINF:-1 tvg-id="Pyatnitsa.Friday.ru" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/russia/pyatnitsa-ru.png",Pyatnitsa!
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/10020562535ccb1175fa8b
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/10020562535ccb1175fa8b
 #EXTINF:-1 tvg-id="TNT.ru" group-title="Generalista" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/russia/tnt-ru.png",TNT
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/371099324285e376d4d45c
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/371099324285e376d4d45c
 
 
 # Info
@@ -278,19 +278,19 @@ https://edge.fstv-live-linear-channel.top.comcast.net/Content/HLS_HLSv3/Live/cha
 
 # Music
 #EXTINF:-1 tvg-id="Mezzo.fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/mezzo-fr.png" group-title="Música",Mezzo
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1556364158c79f762e7b57
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1556364158c79f762e7b57
 #EXTINF:-1 tvg-id="MezzoLive.fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/mezzo-live-fr.png" group-title="Música",Mezzo Live
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3602344519640e3a7e1fb2
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3602344519640e3a7e1fb2
 #EXTINF:-1 tvg-id="StingrayClassica.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/stingray-classica-es.png" group-title="Música",Stingray Classica
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/296948497449bcfe0b3360
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/296948497449bcfe0b3360
 #EXTINF:-1 tvg-id="StingrayDjazz.nl" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/stingray-djazz-es.png" group-title="Música",Stingray Djazz
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4228913346e68874329754
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/4228913346e68874329754
 #EXTINF:-1 tvg-id="StingrayLoud.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/stingray-loud-ca.png" group-title="Música",Stingray Loud
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/16052425729d9f04de9dee
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/16052425729d9f04de9dee
 #EXTINF:-1 tvg-id="StingrayiConcerts.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/d32e347bb7c4c640dceec23957802ad9182f58a6/countries/spain/stingray-iconcerts-es.png" group-title="Música",Stingray iConcerts
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/16729529834b4e60743f87
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/16729529834b4e60743f87
 #EXTINF:-1 tvg-id="ClubbingTV.fr" group-title="Música" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/misc/vod/clubbing-tv-vod.png",Clubbing TV
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3759226559cd778140d3fb
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3759226559cd778140d3fb
 #EXTINF:-1 tvg-id="AlmaLusa.pt" group-title="Música" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/14/Logo-channel-c686df60-9ab4-11ea-84f1-15e394418217-250x250.png/revision/latest?cb=20220116184216" country="Portugal",Alma Lusa
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3972324290
 
@@ -305,7 +305,7 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2370723370
 #EXTINF:-1 tvg-id="AXNWhite.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/axn-white-hd-pt.png" group-title="Cinema" country="Portugal",AXN White
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/477021226
 #EXTINF:-1 tvg-id="CanalHollywood.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/canal-hollywood-hd-pt.png" group-title="Cinema" country="Portugal",Canal Hollywood
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/7080840411e9f3bd3b681
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/7080840411e9f3bd3b681
 #EXTINF:-1 tvg-id="Cinemundo.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/cine-mundo-hd-pt.png" group-title="Cinema" country="Portugal",CineMundo
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2596009475
 #EXTINF:-1 tvg-id="StarChannel.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/star-channel-pt.png" group-title="Cinema" country="Portugal",STAR Channel
@@ -329,7 +329,7 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/4064509244
 #EXTINF:-1 tvg-id="TVCine.Top.pt" group-title="Cinema" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/tvcine-top-hd-pt.png" country="Portugal",TVCine Top
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/405619759
 #EXTINF:-1 tvg-id="NOS.Studios.pt" group-title="Cinema" tvg-logo="https://zupimages.net/up/26/06/ocpn.png",NOS Studios
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/39657016396db00c2d9e81
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/39657016396db00c2d9e81
 
 #EXTINF:-1 tvg-id="CanalBoxOffice.fr" tvg-name="Canal+ Box Office" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/canal-plus-box-office-fr.png" group-title="Cinema" country="France",Canal+ Box Office
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/821044379
@@ -338,17 +338,17 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/289838749
 #EXTINF:-1 tvg-id="CanalGrandEcran.fr" tvg-name="Canal+ Grand Ecran" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/canal-plus-grand-ecran-fr.png" group-title="Cinema" country="France",Canal+ Grand Ecran
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/764514828
 #EXTINF:-1 tvg-id="Cine+OCS.fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cine-plus-ocs-fr.png" group-title="Cinema" country="France",Ciné+ OCS
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1241349700d812a2e9224f
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1241349700d812a2e9224f
 #EXTINF:-1 tvg-id="Cine+Frisson.fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cine-plus-frisson-fr.png" group-title="Cinema" country="France",Ciné+ Frisson
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4419846843b1345797858
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/4419846843b1345797858
 #EXTINF:-1 tvg-id="Cine+Emotion.fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cine-plus-emotion-fr.png" group-title="Cinema" country="France",Ciné+ Emotion
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2737270354dc417dc353b0
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2737270354dc417dc353b0
 #EXTINF:-1 tvg-id="Cine+Family.fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cine-plus-family-fr.png" group-title="Cinema" country="France",Ciné+ Family
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2704150133fbb48751b7b5
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2704150133fbb48751b7b5
 #EXTINF:-1 tvg-id="Cine+Festival.fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cine-plus-festival-fr.png" group-title="Cinema" country="France",Ciné+ Festival
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/26514025573f474a0abd81
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/26514025573f474a0abd81
 #EXTINF:-1 tvg-id="Cine+Classic.fr" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/cine-plus-classic-fr.png" group-title="Cinema" country="France",Ciné+ Classic
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/351213883544926ea6dec5
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/351213883544926ea6dec5
 
 
 # Entertainment
@@ -359,7 +359,7 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1149970122
 #EXTINF:-1 tvg-id="SICCaras.pt" group-title="Entretenimento" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/sic-caras-pt.png" country="Portugal",SIC Caras
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2736589383
 #EXTINF:-1 tvg-id="Localvisao.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/6f7efcdd03d80c9117b317647a274fa26f56d00e/countries/portugal/localvisao-tv-pt.png" group-title="Entretenimento" country="Portugal",Localvisão
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4001042963fc5a476493a8
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/4001042963fc5a476493a8
 #EXTINF:-1 tvg-id="CanalQ.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/canal-q-pt.png" group-title="Entretenimento" country="Portugal",Canal Q
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2767092518
 
@@ -391,18 +391,18 @@ http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 tvg-id="Love.Nature.ca" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/love-nature-4k-white-ca.png" group-title="Entretenimento",Love Nature 4K
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 tvg-id="travelxp.4K.de" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/india/travelxp-4k-in.png" group-title="Entretenimento",Travelxp
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/249077674197002c79261a
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/249077674197002c79261a
 #EXTINF:-1 tvg-id="MuseumTV.fr" tvg-name="Museum TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/world-europe/museum-eu.png" group-title="Entretenimento",Museum TV
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/27363886393b5b106b00d8
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/27363886393b5b106b00d8
 #EXTINF:-1 tvg-id="MyZen.4K.fr" tvg-name="MyZen 4K" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/my-zen-tv-es.png" group-title="Entretenimento",MyZen TV
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2233165627cefa09c11eba
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2233165627cefa09c11eba
 
 #EXTINF:-1 tvg-id="Cacavision.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/cacavision-pt.png" group-title="Entretenimento" country="Portugal",Caçavision
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3682477794
 #EXTINF:-1 tvg-id="CacaEPesca.pt" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/caca-e-pesca-pt.png" group-title="Entretenimento" country="Portugal",Caça e Pesca
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/700421686a2540175cb7b
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/700421686a2540175cb7b
 #EXTINF:-1 tvg-id="OneToro.es" group-title="Entretenimento" tvg-logo="https://zupimages.net/up/26/06/u3ul.png" country="Portugal",OneToro
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1243809524ae367b5e76b4
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1243809524ae367b5e76b4
 
 #EXTINF:-1 tvg-id="JDCV.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/7/76/RMC_S00334306_program_logo.png" group-title="Entretenimento",J'irai dormir chez vous
 https://jmp2.uk/stvp-FRBD4800001P4
@@ -440,9 +440,9 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3654160632
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3836623176
 
 #EXTINF:-1 tvg-id="Eurosport1.pt" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/eurosport-1-fr.png" country="Portugal",Eurosport 1 PT
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/25495184398c97e1fbefd8
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/25495184398c97e1fbefd8
 #EXTINF:-1 tvg-id="Eurosport2.pt" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/france/eurosport-2-fr.png" country="Portugal",Eurosport 2 PT
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/3495357111684554a016fd
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/3495357111684554a016fd
 
 #EXTINF:-1 tvg-id="Canal11.pt" tvg-logo= "https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/portugal/canal11-pt.png" group-title="Desporto" country="Portugal",Canal 11
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1835935719
@@ -503,7 +503,7 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2899051504
 # Canada-USA
 #EXTINF:-1 tvg-id="Reseau.des.Sports.RDS.ca" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/rds-ca.png",RDS
 https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=839&redirect_stream=true&max_res=true
-# RDS CA Alternative https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1782224974e913fab8b533
+# RDS CA Alternative https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1782224974e913fab8b533
 #EXTINF:-1 tvg-id="Reseau.des.Sports2.RDS2.ca" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/rds-2-ca.png",RDS2
 https://ep.letzmy.dpdns.org/extractor/video.m3u8?host=dlstreams&url=https://thedaddy.li/watch.php?id=840&redirect_stream=true&max_res=true
 #EXTINF:-1 tvg-id="RDSInfo.ca" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/rds-info-ca.png",RDS Info
@@ -590,16 +590,16 @@ https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2721727780
 #EXTINF:-1 tvg-id="TNT.Sports.4.HD.uk" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-4-uk.png" country="United Kingdom",TNT Sports 4
 https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/270178612
 #EXTINF:-1 tvg-id="TNT.Sports.Ultimate.uk" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/tnt-sports-ultimate-uk.png" country="United Kingdom",TNT Sports Ultimate
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/1229280683b3c73f5d9ad5
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/1229280683b3c73f5d9ad5
 
 
 # Russia
 #EXTINF:-1 tvg-id="KHL.ru" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/russia/khl-ru.png",KHL
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2890854598f5b804149c2
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/2890854598f5b804149c2
 #EXTINF:-1 tvg-id="KHL.Prime.ru" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/russia/khl-prime-ru.png",KHL Prime
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4045527153e90ef006c64a
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/4045527153e90ef006c64a
 
 
 # Others
 #EXTINF:-1 tvg-id="RedBullTV.de" group-title="Desporto" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/germany/red-bull-tv-de.png",Red Bull TV
-https://letzmy.dpdns.org/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/852046284590b908de7e
+https://letzmy.dpdns.org/manifest.m3u8?url=https://geil.to/live/play/852046284590b908de7e
